@@ -1,252 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stephen Kamathiro | Cybersecurity and ICT Infrastructure</title>
-<meta name="description" content="Stephen Kamathiro is an ICT and cybersecurity professional in Kenya with 6+ years running secure infrastructure for 2,000+ users, now researching AI-driven threat detection.">
-<link rel="canonical" href="https://kamathiro.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Stephen Kamathiro | Cybersecurity and ICT Infrastructure">
-<meta property="og:description" content="Secure, reliable infrastructure and AI-driven security research.">
-<meta property="og:url" content="https://kamathiro.github.io/">
-<meta property="og:image" content="https://kamathiro.github.io/profile.jpg">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Stephen Kamathiro","url":"https://kamathiro.github.io/","jobTitle":"Assistant System Administrator","worksFor":{"@type":"CollegeOrUniversity","name":"Kiriri Women's University of Science and Technology"},"address":{"@type":"PostalAddress","addressCountry":"KE"},"sameAs":["https://www.linkedin.com/in/stephen-kamathiro-b3b7b71b9/","https://github.com/Kamathiro","https://orcid.org/0009-0009-2607-057X"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f7f8;--panel:#fff;--ink:#101418;--mute:#58626e;--rule:#d9dde2;--acc:#1d4ed8;--accbg:#e8eefc;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1115;--panel:#141a20;--ink:#e8ecf0;--mute:#98a3b0;--rule:#27303a;--acc:#7aa7ff;--accbg:#172338}}
-:root[data-theme="dark"]{--bg:#0d1115;--panel:#141a20;--ink:#e8ecf0;--mute:#98a3b0;--rule:#27303a;--acc:#7aa7ff;--accbg:#172338}
-*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-body{background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--acc);text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
-.w{max-width:960px;margin:auto;padding:0 24px}
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
-.logo{font:600 17px "IBM Plex Serif",Georgia,serif;color:var(--ink)}
-.logo:hover{text-decoration:none}
-nav{display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none}
-nav a{color:var(--mute);font-size:14px;padding:6px 10px;border-radius:6px;white-space:nowrap}
-nav a:hover{color:var(--ink);text-decoration:none;background:var(--accbg)}
-#theme{border:1px solid var(--rule);background:none;color:var(--ink);width:32px;height:32px;border-radius:6px;cursor:pointer;flex:none}
-.hero{display:grid;grid-template-columns:1fr 168px;gap:56px;align-items:center;padding:88px 0 64px}
-.hero img,.hero .ph{width:168px;height:168px;border-radius:12px;object-fit:cover;border:1px solid var(--rule);display:block;background:var(--panel)}
-.ph{display:grid;place-items:center;font:600 44px "IBM Plex Serif",serif;color:var(--acc)}
-h1{font:600 clamp(40px,7vw,68px)/1.04 "IBM Plex Serif",Georgia,serif;letter-spacing:-.02em;margin-bottom:20px}
-.role{font-size:19px;color:var(--ink);max-width:34em;margin-bottom:12px}
-.sub{color:var(--mute);max-width:34em;margin-bottom:28px}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:500;font-size:15px;border:1px solid var(--rule);color:var(--ink);background:var(--panel)}
-.btn:hover{text-decoration:none;border-color:var(--acc);color:var(--acc)}
-.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
-.btn.p:hover{color:#fff;filter:brightness(1.1)}
-.proof{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.proof div{padding:22px 20px 22px 0}
-.proof div+div{padding-left:20px;border-left:1px solid var(--rule)}
-.proof b{display:block;font:600 30px/1.1 "IBM Plex Serif",serif}
-.proof span{color:var(--mute);font-size:14px}
-section{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:72px 0 0}
-section>h2{font:600 22px/1.3 "IBM Plex Serif",serif;position:sticky;top:calc(env(safe-area-inset-top,0px) + 80px);align-self:start}
-.lead{font-size:18px;max-width:40em}
-.lead+.lead{margin-top:16px;color:var(--mute)}
-.role-item{padding:0 0 36px}
-.role-item+.role-item{padding-top:36px;border-top:1px solid var(--rule)}
-.role-item h3{font-size:18px;font-weight:600}
-.where{color:var(--mute);font-size:14.5px;margin-bottom:12px}
-.role-item ul{padding-left:18px}
-.role-item li{margin-bottom:6px;color:var(--ink)}
-.role-item li::marker{color:var(--acc)}
-details summary{cursor:pointer;color:var(--acc);font-size:14.5px;margin-top:8px}
-.proj{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:26px;margin-bottom:20px}
-.proj h3{font:600 20px/1.3 "IBM Plex Serif",serif;margin-bottom:6px}
-.proj .st{font-size:13.5px;color:var(--acc);font-weight:500;margin-bottom:12px}
-.proj p{color:var(--mute);margin-bottom:12px}
-.proj dl{display:grid;grid-template-columns:90px 1fr;gap:6px 16px;font-size:14.5px;margin-bottom:14px}
-.proj dt{color:var(--mute)}
-.skills{display:grid;gap:22px}
-.skills h3{font-size:14.5px;font-weight:600;margin-bottom:6px}
-.skills p{color:var(--mute)}
-.edu li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.edu li:first-child{padding-top:0}
-.edu strong{font-weight:600}
-.edu span{color:var(--mute);font-size:14.5px}
-.edu em{font-style:normal;color:var(--mute);font-size:14px;grid-row:1;grid-column:2;text-align:right}
-.contact p{max-width:34em;margin-bottom:22px;font-size:18px}
-footer{margin-top:96px;border-top:1px solid var(--rule);padding:28px 0;color:var(--mute);font-size:14px}
-footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-@media(max-width:760px){
-.hero{grid-template-columns:1fr;padding:48px 0 40px;gap:28px}.hero>div:last-child{order:-1}.hero img,.hero .ph{width:104px;height:104px}
-.proof{grid-template-columns:repeat(2,1fr)}.proof div:nth-child(3){border-left:0;padding-left:0}.proof div:nth-child(n+3){border-top:1px solid var(--rule)}
-section{grid-template-columns:1fr;gap:20px;padding-top:56px}section>h2{position:static}
-.logo{display:none}.edu li{grid-template-columns:1fr}.edu em{grid-row:auto;grid-column:auto;text-align:left}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stephen Wanjohi Kamathiro — Cybersecurity professional, AI researcher and ICT infrastructure specialist based in Kenya.">
+  <meta name="theme-color" content="#080d18">
+  <title>Stephen Wanjohi Kamathiro | Cybersecurity & AI</title>
+  <style>
+    :root {
+      --bg:#080d18; --panel:#101a2b; --panel2:#0d1524; --text:#eef4ff;
+      --muted:#a9b7cc; --blue:#67a5ff; --cyan:#5de0dc; --line:rgba(170,195,230,.16);
+      --gold:#f4c96b; --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(43,99,177,.18),transparent 36%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(8,13,24,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--cyan)}
+    .links{display:flex;gap:23px;align-items:center;color:var(--muted);font-size:.92rem}
+    .links a:hover{color:var(--text)}
+    .menu{display:none;background:transparent;color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:10px}
+    .hero{padding:92px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:17px 0 20px}
+    h1 span{background:linear-gradient(100deg,#fff 10%,#78b5ff 60%,#6de5df);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(1.08rem,2vw,1.3rem);color:#d0dced;max-width:720px}
+    .sublead{color:var(--muted);max-width:700px;margin-top:16px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(110deg,#4388ed,#5dcae4);color:#06101d;border:0}
+    .btn:hover{transform:translateY(-2px)}
+    .hero-card{padding:26px;border:1px solid rgba(103,165,255,.3);border-radius:24px;background:linear-gradient(145deg,rgba(26,49,82,.92),rgba(13,21,36,.94));box-shadow:0 25px 80px rgba(0,0,0,.25)}
+    .orbit{height:185px;display:grid;place-items:center;position:relative;margin-bottom:16px}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(93,224,220,.35);border-radius:50%;width:175px;height:175px}
+    .orbit:after{width:132px;height:132px;border-color:rgba(103,165,255,.5)}
+    .shield{font-size:4.3rem;z-index:1;filter:drop-shadow(0 0 22px rgba(93,224,220,.35))}
+    .hero-card h2{font-size:1.1rem;margin:0 0 6px}.hero-card p{color:var(--muted);margin:0;font-size:.94rem}
+    .degree{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:.92rem}
+    .degree strong{color:var(--text)}.degree span{color:var(--cyan);text-align:right}
+    section{padding:66px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:720px;margin-bottom:30px}
+    .section-head h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.035em;line-height:1.15;margin:8px 0 10px}
+    .section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(150deg,rgba(18,30,49,.94),rgba(12,20,34,.94));border:1px solid var(--line);border-radius:18px;padding:22px}
+    .card .icon{font-size:1.55rem}.card h3{margin:10px 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+    .tag{font-size:.85rem;color:#d9e8fb;background:rgba(103,165,255,.1);border:1px solid rgba(103,165,255,.2);padding:6px 11px;border-radius:999px}
+    .research{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+    .research .card{padding:27px}
+    .highlight{color:var(--gold);font-weight:750;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}
+    .project-list{display:grid;gap:14px}
+    .project{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:15px;background:rgba(16,26,43,.65)}
+    .project b{display:block;margin-bottom:3px}.project p{margin:0;color:var(--muted);font-size:.92rem}
+    .timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .timeline .card{border-left:3px solid var(--blue)}
+    .timeline small{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+    .contact{background:linear-gradient(120deg,rgba(41,91,158,.2),rgba(47,177,174,.08));border:1px solid rgba(103,165,255,.24);border-radius:24px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .contact h2{margin:0 0 8px;font-size:2rem}.contact p{margin:0;color:var(--muted)}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem}
+    .note{font-size:.82rem;color:#8798b0;margin-top:14px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:28px}.hero-card{max-width:520px}.grid{grid-template-columns:repeat(2,1fr)}.research{grid-template-columns:1fr}.links{gap:13px;font-size:.82rem}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.nav-inner{min-height:62px}.menu{display:block}.links{display:none;position:absolute;top:62px;left:0;right:0;background:#0b1322;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.grid,.timeline{grid-template-columns:1fr}.hero{padding-top:52px}.contact{align-items:flex-start;flex-direction:column}.contact h2{font-size:1.65rem}section{padding:52px 0}}
+  </style>
 </head>
 <body>
-<header class="top"><div class="w bar">
-  <a class="logo" href="#top">Stephen Kamathiro</a>
-  <nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-  <button id="theme" aria-label="Switch light or dark mode" title="Light / dark">&#9680;</button>
-</div></header>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">SWK<span>.</span></a>
+      <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">Menu</button>
+      <nav class="links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main class="w" id="top">
-  <div class="hero">
-    <div>
-      <h1>Stephen Kamathiro</h1>
-      <p class="role">Cybersecurity and ICT infrastructure professional building secure, reliable systems for large user communities.</p>
-      <p class="sub">Six years running university and county government infrastructure. Now completing an MSc in Cyber Security and starting an MSc in Artificial Intelligence, researching machine-learning defences against DDoS attacks. Based in Kenya.</p>
-      <div class="row">
-        <a class="btn p" href="#contact">Get in touch</a>
-        <a class="btn" href="https://www.linkedin.com/in/stephen-kamathiro-b3b7b71b9/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/Kamathiro" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://orcid.org/0009-0009-2607-057X" target="_blank" rel="noopener">ORCID</a>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Cybersecurity · Artificial Intelligence · ICT</div>
+        <h1>Stephen Wanjohi <span>Kamathiro</span></h1>
+        <p class="lead">Cybersecurity Professional | Artificial Intelligence Researcher | ICT Infrastructure Specialist</p>
+        <p class="sublead">I work at the intersection of cybersecurity, intelligent systems and reliable ICT infrastructure. My focus is turning technical knowledge and research into practical solutions that help protect digital systems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get in touch ↗</a>
+          <a class="btn" href="https://github.com/wanjohisteve" target="_blank" rel="noopener">View GitHub</a>
+          <!-- Replace the LinkedIn URL below with your own profile URL. -->
+          <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
       </div>
+      <aside class="hero-card" aria-label="Academic focus">
+        <div class="orbit"><div class="shield">🛡️</div></div>
+        <h2>Two disciplines. One direction.</h2>
+        <p>Combining security thinking with intelligent technologies to build safer, more resilient digital environments.</p>
+        <div class="degree"><strong>MSc Cyber Security</strong><span>Completed</span></div>
+        <div class="degree"><strong>MSc Artificial Intelligence</strong><span>In progress</span></div>
+      </aside>
     </div>
-    <div><img src="profile.jpg" alt="Portrait of Stephen Kamathiro" width="168" height="168" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='https://github.com/Kamathiro.png'}else{var d=document.createElement('div');d.className='ph';d.textContent='SK';this.replaceWith(d)}"></div>
-  </div>
 
-  <div class="proof" role="list">
-    <div role="listitem"><b>2,000+</b><span>users supported</span></div>
-    <div role="listitem"><b>99.5%</b><span>uptime across 50+ systems</span></div>
-    <div role="listitem"><b>300+</b><span>staff on a secure VPN, zero unauthorized access</span></div>
-    <div role="listitem"><b>15+</b><span>critical vulnerabilities remediated</span></div>
-  </div>
-
-  <section id="about">
-    <h2>About</h2>
-    <div>
-      <p class="lead">I run ICT infrastructure and security for organisations where downtime and data loss are not acceptable. My work covers servers, networks, backups, access control, ERP delivery and policy compliance.</p>
-      <p class="lead">I am now focusing on the research side of security: using machine learning to detect attacks on software-defined networks, with an emphasis on explainable results and realistic datasets.</p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-    <div>
-      <div class="role-item">
-        <h3>Assistant System Administrator</h3>
-        <p class="where">Kiriri Women's University of Science and Technology &middot; May 2025 to present</p>
-        <ul>
-          <li>Lead ICT strategy and governance aligned with institutional goals, covering the infrastructure roadmap and policy development.</li>
-          <li>Deliver large projects including ERP deployment, cloud migration and cybersecurity initiatives.</li>
-          <li>Monitor servers, updates and backups across 50+ systems: 99.5% uptime and zero data loss incidents.</li>
-          <li>Provide support and account management for 2,000+ users with a 95% ticket resolution rate.</li>
-        </ul>
-        <details><summary>Show more</summary><ul>
-          <li>Enforce ICT policy and compliance through audits and remediation across all systems.</li>
-          <li>Cut inter-departmental resolution time by 30% through cross-functional coordination.</li>
-          <li>Manage network devices, IP addressing and DNS/DHCP for 2,000+ endpoints.</li>
-          <li>Enforce antivirus and firewall compliance, reaching 100% security policy adherence.</li>
-          <li>Reduced support inquiries by 20% with documented changes and user guides.</li>
-        </ul></details>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">01 / About</div><h2>Technology with security at its core.</h2><p>I bring practical ICT infrastructure experience together with postgraduate study and applied research in cybersecurity and artificial intelligence.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">🎓</div><h3>Academic foundation</h3><p>Master’s-level study in Cyber Security, with ongoing postgraduate study in Artificial Intelligence.</p></article>
+          <article class="card"><div class="icon">🖥️</div><h3>ICT operations</h3><p>Experience supporting university and public-sector ICT environments, systems, users and infrastructure.</p></article>
+          <article class="card"><div class="icon">🔬</div><h3>Applied research</h3><p>Research interests include machine learning for network defence, DDoS detection, explainability and adaptive security.</p></article>
+        </div>
       </div>
-      <div class="role-item">
-        <h3>ICT Officer</h3>
-        <p class="where">Kiriri Women's University of Science and Technology &middot; Oct 2021 to May 2025</p>
-        <ul>
-          <li>Deployed an ICT governance framework that raised system uptime to 99.2%.</li>
-          <li>Ran a quarterly security audit programme: 15+ critical vulnerabilities fixed, 100% software licence compliance.</li>
-          <li>Designed a secure VPN for 300+ staff with zero unauthorized access incidents.</li>
-          <li>Led the student-data ERP rollout and automated integrity audits at 99.8% accuracy.</li>
-          <li>Mentored 5 support staff, cutting average ticket resolution from 8 hours to 2.</li>
-        </ul>
-        <details><summary>Show more</summary><ul>
-          <li>Managed infrastructure for 2,000+ users and reduced downtime by 40% year over year.</li>
-          <li>Ran upgrades and backups for 50+ systems with zero data loss over 3+ years.</li>
-          <li>Trained 500+ end users and reached 95% adoption of new systems.</li>
-          <li>Kept antivirus, print and email services at 99.5% availability with no major breaches.</li>
-        </ul></details>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">02 / Expertise</div><h2>Areas I am developing and applying.</h2><p>A practical skill set across infrastructure, security testing, monitoring and intelligent automation.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">🌐</div><h3>Network security</h3><p>Network fundamentals, traffic analysis, reconnaissance and defensive monitoring.</p><div class="taglist"><span class="tag">Nmap</span><span class="tag">Wireshark</span><span class="tag">TCP/IP</span></div></article>
+          <article class="card"><div class="icon">🔐</div><h3>Application security</h3><p>Web security testing, vulnerability identification and remediation guidance.</p><div class="taglist"><span class="tag">OWASP ZAP</span><span class="tag">OWASP Top 10</span></div></article>
+          <article class="card"><div class="icon">🛡️</div><h3>Security operations</h3><p>Security event monitoring, log analysis, incident investigation and defensive practices.</p><div class="taglist"><span class="tag">Wazuh</span><span class="tag">Sysinternals</span></div></article>
+          <article class="card"><div class="icon">🧠</div><h3>Artificial intelligence</h3><p>Machine learning concepts, model evaluation and explainable AI for security use cases.</p><div class="taglist"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">SHAP</span></div></article>
+          <article class="card"><div class="icon">⚙️</div><h3>Automation & scripting</h3><p>Using code to analyse data, automate repeatable tasks and support technical workflows.</p><div class="taglist"><span class="tag">Python</span><span class="tag">Git</span><span class="tag">Linux</span></div></article>
+          <article class="card"><div class="icon">🏢</div><h3>ICT infrastructure</h3><p>System administration, user support, troubleshooting and reliable technology operations.</p><div class="taglist"><span class="tag">Windows</span><span class="tag">Linux</span><span class="tag">Networking</span></div></article>
+        </div>
       </div>
-      <div class="role-item">
-        <h3>Assistant ICT Support Officer</h3>
-        <p class="where">Nyandarua County Government &middot; Jan 2021 to Jun 2021</p>
-        <ul>
-          <li>Maintained 20+ servers and 100+ peripherals at 98% uptime.</li>
-          <li>Introduced firewalls, antimalware and access controls, reducing security incidents by 50%.</li>
-          <li>Built disaster recovery procedures with monthly drills, zero data loss and a 4-hour RTO for critical systems.</li>
-          <li>Supported 150+ users at a 92% first-contact resolution rate and cut vendor costs by 20%.</li>
-        </ul>
+    </section>
+
+    <section id="research">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">03 / Research</div><h2>Research focused on intelligent network defence.</h2><p>My academic work explores how machine learning can support detection and mitigation of cyber threats.</p></div>
+        <div class="research">
+          <article class="card">
+            <div class="highlight">Cybersecurity · Software-defined networking</div>
+            <h3>Adaptive and explainable DDoS detection and mitigation</h3>
+            <p>Research on detecting Distributed Denial of Service attacks in Software-Defined Networking using machine learning, model optimisation, concept-drift monitoring and explainability, alongside intelligent mitigation.</p>
+            <div class="taglist"><span class="tag">XGBoost</span><span class="tag">Bayesian optimisation</span><span class="tag">ADWIN</span><span class="tag">SHAP</span><span class="tag">Deep Q-Network</span></div>
+          </article>
+          <article class="card">
+            <div class="highlight">Research interests</div>
+            <h3>Where cybersecurity meets AI</h3>
+            <p>Areas of continued interest include:</p>
+            <ul style="color:var(--muted);padding-left:20px">
+              <li>AI-assisted vulnerability assessment</li>
+              <li>Intelligent threat detection</li>
+              <li>Explainable machine learning</li>
+              <li>Adaptive cyber defence</li>
+              <li>Secure and responsible AI systems</li>
+            </ul>
+          </article>
+        </div>
       </div>
-      <div class="role-item">
-        <h3>ICT Intern</h3>
-        <p class="where">Baringo County Government &middot; Jan 2017 to Aug 2017</p>
-        <ul>
-          <li>Documented 20+ defects across 3 software projects, reducing post-deployment issues by 35%.</li>
-          <li>Managed backup and recovery for 5 mission-critical servers with 100% data integrity.</li>
-        </ul>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">04 / Projects</div><h2>Evidence through practical work.</h2><p>Selected projects and portfolio work. Add links to each repository as the projects are published.</p></div>
+        <div class="project-list">
+          <article class="project"><div class="icon">📡</div><div><b>Network Traffic Analyser</b><p>Python-based analysis of network traffic data. Add the repository link and a short description of tested features.</p></div></article>
+          <article class="project"><div class="icon">🧪</div><div><b>Web Application Security Lab</b><p>Document authorised testing in a deliberately vulnerable lab using OWASP ZAP, with validated findings and remediation steps.</p></div></article>
+          <article class="project"><div class="icon">📊</div><div><b>Security Monitoring Lab</b><p>Build a small monitoring environment, analyse security events and document alert investigation using Wazuh.</p></div></article>
+          <article class="project"><div class="icon">🤖</div><div><b>AI for Cybersecurity</b><p>Develop and evaluate a machine-learning security use case, documenting the dataset, method, metrics and limitations.</p></div></article>
+        </div>
+        <p class="note">Only publish projects you have actually completed. Include a README, screenshots where safe, test methodology, limitations and remediation guidance.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="research">
-    <h2>Research and projects</h2>
-    <div>
-      <article class="proj">
-        <h3>Adaptive DDoS detection in software-defined networks</h3>
-        <p class="st">MSc research, in progress</p>
-        <p>Detecting DDoS attacks in SDN environments by combining XGBoost with a Deep Q-Network, evaluated on realistic datasets.</p>
-        <dl><dt>Methods</dt><dd>XGBoost, Deep Q-Network (reinforcement learning)</dd><dt>Focus</dt><dd>Explainability and realistic traffic data</dd><dt>Area</dt><dd>SDN, machine learning, network security</dd></dl>
-      </article>
-      <article class="proj">
-        <h3>Network Traffic Analyzer</h3>
-        <p class="st">Open source, Python</p>
-        <p>A command-line security tool that analyses network traffic and identifies high-volume source IP addresses.</p>
-        <a href="https://github.com/Kamathiro/network-traffic-analyzer" target="_blank" rel="noopener">View source on GitHub</a>
-      </article>
-    </div>
-  </section>
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">05 / Experience & development</div><h2>Practical experience. Continuous learning.</h2><p>My professional background is grounded in ICT support and infrastructure operations, complemented by ongoing technical development.</p></div>
+        <div class="timeline">
+          <article class="card"><small>Professional experience</small><h3>Assistant System Administrator</h3><p>ICT systems support, troubleshooting, user assistance and infrastructure operations in a university environment.</p></article>
+          <article class="card"><small>Earlier experience</small><h3>ICT support & infrastructure</h3><p>Experience in ICT support and infrastructure-related work, including public-sector technology environments.</p></article>
+          <article class="card"><small>Academic qualification</small><h3>MSc Cyber Security</h3><p>Postgraduate foundation in cybersecurity, with research focused on network threat detection and mitigation.</p></article>
+          <article class="card"><small>Current studies</small><h3>MSc Artificial Intelligence</h3><p>Further developing knowledge in AI and its responsible application to real-world technical challenges.</p></article>
+        </div>
+      </div>
+    </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>Security</h3><p>Security audits, compliance, firewalls, access control, incident management, antivirus and endpoint policy, GNS3 network simulation</p></div>
-      <div><h3>Infrastructure</h3><p>Systems and server administration, network configuration, DNS/DHCP, VPN, hardware lifecycle, backup and replication</p></div>
-      <div><h3>Resilience and operations</h3><p>Disaster recovery, business continuity, project management, vendor management, licensing, documentation</p></div>
-      <div><h3>Delivery and support</h3><p>ERP systems, data integrity, help desk, user training, troubleshooting</p></div>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <ul class="edu">
-      <li><strong>MSc, Artificial Intelligence</strong><em>May 2026 to present</em><span>Open University of Kenya</span></li>
-      <li><strong>MSc, Cyber Security</strong><em>Jan 2024 to present</em><span>Mount Kenya University, thesis stage</span></li>
-      <li><strong>BSc, Information Technology</strong><em>2018 to 2022</em><span>Mount Kenya University</span></li>
-      <li><strong>Diploma, Information Technology</strong><em>2015 to 2016</em><span>Kisii University</span></li>
-      <li><strong>Network Fundamentals Using GNS3 and Network Security</strong><em>2018 to 2019</em><span>Cybrary</span></li>
-      <li><strong>Computer Repair and Maintenance</strong><span>Elias ICT Centre, Baringo</span></li>
-    </ul>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2>Contact</h2>
-    <div>
-      <p>I am open to roles and collaborations in cybersecurity, ICT infrastructure, systems administration and AI for security. Email or LinkedIn is the fastest way to reach me.</p>
-      <div class="row"><a class="btn p" href="mailto:wanjohisteve85@gmail.com">Send an email</a><a class="btn" href="https://www.linkedin.com/in/stephen-kamathiro-b3b7b71b9/" target="_blank" rel="noopener">Message on LinkedIn</a></div>
-    </div>
-  </section>
-</main>
-
-<footer><div class="w"><span>&copy; 2026 Stephen Kamathiro</span><span>Kenya</span></div></footer>
-
-<script>
-(function(){
-  var r=document.documentElement,b=document.getElementById('theme');
-  try{var t=localStorage.getItem('theme');if(t)r.setAttribute('data-theme',t)}catch(e){}
-  b.addEventListener('click',function(){
-    var dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);
-    var n=dark?'light':'dark';r.setAttribute('data-theme',n);
-    try{localStorage.setItem('theme',n)}catch(e){}
-  });
-})();
-</script>
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="eyebrow">06 / Contact</div><h2>Let's connect and build securely.</h2><p>For professional opportunities, research collaboration and cybersecurity discussions.</p></div>
+          <div class="actions" style="margin:0">
+            <!-- Replace YOUR_EMAIL with your professional email address. -->
+            <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a>
+            <a class="btn" href="https://github.com/wanjohisteve" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+        <p class="note">Before publishing: replace the email placeholder and LinkedIn link, add verified project links, and confirm all experience and qualification details.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Stephen Wanjohi Kamathiro · Kenya · Cybersecurity & Artificial Intelligence</div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
 </body>
 </html>
