@@ -150,6 +150,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 :root[data-theme="light"] .card:hover,:root[data-theme="light"] .tools div:hover,:root[data-theme="light"] .ach .row:hover{box-shadow:0 12px 28px rgba(13,138,74,.16)}
 @media(max-width:600px){.tg{padding:7px 12px;font-size:.76rem}nav .wrap{gap:10px}}
 </style>
+<style>.pick{text-align:center;margin:0;font-weight:700}.mail .btn{flex:1 1 120px;text-align:center;font-family:inherit;line-height:1.5}.mail button.btn{font-size:1rem}</style>
+<style>.big{width:100%;font-size:1.05rem;padding:14px}.more summary{cursor:pointer;color:var(--green);font-weight:700;text-align:center;margin:4px 0 12px}.small{font-size:.92rem}</style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">SWK<b>.</b></a>
@@ -232,8 +234,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <div class="contact" id="form">
     <div class="two"><label>Name<input id="n" autocomplete="name"></label><label>Email<input id="e" type="email" autocomplete="email"></label></div>
     <label>Message<textarea id="m"></textarea></label>
-    <div class="links2"><button class="btn fill" id="send" type="button">Send message</button><button class="btn line" id="gm" type="button">Open in Gmail</button></div>
-    <p class="mailline">Or email me directly: <a class="g" href="mailto:wanjohisteve85@gmail.com">wanjohisteve85@gmail.com</a></p>
+    <button class="btn fill big" id="send" type="button">Send message</button>
+    <p class="mailline" id="mstatus" aria-live="polite">Fill in your email and message, then press Send. I will open your own email service for you.</p>
+    <details class="more"><summary>Use a different email service</summary>
+    <div class="links2 mail">
+      <a class="btn fill" id="m-gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=wanjohisteve85@gmail.com" target="_blank" rel="noopener">Gmail</a>
+      <a class="btn fill" id="m-outlook" href="https://outlook.live.com/mail/0/deeplink/compose?to=wanjohisteve85@gmail.com" target="_blank" rel="noopener">Outlook</a>
+      <a class="btn fill" id="m-yahoo" href="https://compose.mail.yahoo.com/?to=wanjohisteve85@gmail.com" target="_blank" rel="noopener">Yahoo Mail</a>
+      <a class="btn line" id="m-app" href="mailto:wanjohisteve85@gmail.com">Email app</a>
+      <button class="btn line" id="m-copy" type="button">Copy message</button>
+    </div>
+    </details>
+    <p class="mailline small">Or email me directly: <a class="g" href="mailto:wanjohisteve85@gmail.com">wanjohisteve85@gmail.com</a></p>
     <div class="links2"><a class="btn line" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="https://github.com/Kamathiro" target="_blank" rel="noopener">GitHub</a></div>
   </div>
 </div></section>
@@ -244,15 +256,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 var TO='wanjohisteve85@gmail.com';
-document.getElementById('gm').addEventListener('click',function(){
-  var n=document.getElementById('n').value,e=document.getElementById('e').value,m=document.getElementById('m').value;
-  var u='https://mail.google.com/mail/?view=cm&fs=1&to='+TO+'&su='+encodeURIComponent('Message from '+(n||'your portfolio'))+'&body='+encodeURIComponent(m+'\n\n'+n+'\n'+e);
-  window.open(u,'_blank','noopener');
-});
+// To send straight to your inbox without opening any email site, paste your Formspree form URL here (https://formspree.io/f/xxxx).
+var ENDPOINT='';
+var F={n:document.getElementById('n'),e:document.getElementById('e'),m:document.getElementById('m')};
+var P={gmail:document.getElementById('m-gmail'),outlook:document.getElementById('m-outlook'),yahoo:document.getElementById('m-yahoo'),app:document.getElementById('m-app')};
+var st=document.getElementById('mstatus'),NAMES={gmail:'Gmail',outlook:'Outlook',yahoo:'Yahoo Mail',app:'your email app'};
+function parts(){var n=F.n.value.trim(),e=F.e.value.trim();return{subj:'Message from '+(n||'your portfolio'),body:F.m.value+((n||e)?'\n\n'+n+(e?'\n'+e:''):'')}}
+function upd(){var p=parts(),s=encodeURIComponent(p.subj),b=encodeURIComponent(p.body);
+  P.gmail.href='https://mail.google.com/mail/?view=cm&fs=1&to='+TO+'&su='+s+'&body='+b;
+  P.outlook.href='https://outlook.live.com/mail/0/deeplink/compose?to='+TO+'&subject='+s+'&body='+b;
+  P.yahoo.href='https://compose.mail.yahoo.com/?to='+TO+'&subject='+s+'&body='+b;
+  P.app.href='mailto:'+TO+'?subject='+s+'&body='+b;}
+function prov(){var m=F.e.value.trim().toLowerCase().match(/@([^@\s]+)$/);if(!m)return null;var d=m[1];
+  if(/^(gmail|googlemail)\.com$/.test(d))return'gmail';
+  if(/^(outlook|hotmail|live|msn)\./.test(d))return'outlook';
+  if(/^(yahoo\.|ymail\.com$|rocketmail\.com$)/.test(d))return'yahoo';
+  if(/^(icloud|me|mac)\.com$/.test(d))return'app';
+  return'other';}
+function hint(){var pv=prov();if(ENDPOINT){st.textContent='Press Send message and it goes straight to my inbox.';return}
+  if(!pv)st.textContent='Fill in your email and message, then press Send. I will open your own email service for you.';
+  else if(pv==='other')st.textContent='I will copy your message so you can send it from your own email.';
+  else st.textContent='Detected: '+NAMES[pv]+'. Press Send message and it opens for you.';}
+['n','e','m'].forEach(function(k){['input','change'].forEach(function(ev){F[k].addEventListener(ev,upd)})});
+['input','change'].forEach(function(ev){F.e.addEventListener(ev,hint)});
+Object.keys(P).forEach(function(k){['pointerdown','touchstart','focus'].forEach(function(ev){P[k].addEventListener(ev,upd)})});
+upd();
+function copyMsg(done){var p=parts(),t='To: '+TO+'\nSubject: '+p.subj+'\n\n'+p.body;
+  function ok(){done(true)}
+  function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();var r=false;try{r=document.execCommand('copy')}catch(x){}document.body.removeChild(a);done(r)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb();}
+document.getElementById('m-copy').addEventListener('click',function(){copyMsg(function(r){st.textContent=r?'Message copied. Paste it into any email app and send it to '+TO+'.':'Copy failed. Please email '+TO+' directly.'})});
 document.getElementById('send').addEventListener('click',function(){
-  var n=document.getElementById('n').value,e=document.getElementById('e').value,m=document.getElementById('m').value;
-  location.href='mailto:'+TO+'?subject='+encodeURIComponent('Message from '+(n||'your portfolio'))+'&body='+encodeURIComponent(m+'\n\n'+n+'\n'+e);
+  var pv=prov();upd();
+  if(!F.m.value.trim()){st.textContent='Please write your message first.';F.m.focus();return}
+  if(ENDPOINT){
+    if(!F.e.value.trim()){st.textContent='Please enter your email address so I can reply.';F.e.focus();return}
+    var btn=this;btn.disabled=true;st.textContent='Sending...';
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:F.n.value,email:F.e.value,message:F.m.value})})
+      .then(function(r){if(!r.ok)throw new Error('x');st.textContent='Thank you. Your message was sent and I will reply by email.';F.m.value='';upd()})
+      .catch(function(){st.textContent='Sending failed. Please use Copy message below or email '+TO+' directly.';document.querySelector('.more').open=true})
+      .then(function(){btn.disabled=false});
+    return;
+  }
+  if(!pv){st.textContent='Please enter your email address first so I can open the right service.';F.e.focus();return}
+  if(pv==='gmail'||pv==='outlook'||pv==='yahoo'){
+    window.open(P[pv].href,'_blank','noopener');
+    copyMsg(function(r){st.textContent='Opening '+NAMES[pv]+'. Press send there. If you see a "blocked" page, close it and '+(r?'paste your message (already copied) into a new email to ':'email ')+TO+'.';document.querySelector('.more').open=true});
+    return;
+  }
+  if(pv==='app'){st.textContent='Opening your email app.';location.href=P.app.href;return}
+  copyMsg(function(r){st.textContent=(r?'I could not tell which service you use, so I copied your message. Paste it into your email and send it to '+TO+'.':'I could not tell which service you use. Please choose one below or email '+TO+' directly.');document.querySelector('.more').open=true});
 });
+if(ENDPOINT)hint();
 </script>
 <script>
 (function(){
